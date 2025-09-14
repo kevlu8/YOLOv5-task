@@ -1,0 +1,53 @@
+{
+    "task_id": "yolov5",
+    "name": "Object Detection with YOLOv5",
+    "prompt": "prompt.md",
+    "description": "Detect, label, and classify all prominent objects in the provided image using YOLOv5.",
+    "difficulty": "medium",
+    "category": "object_detection",
+    "input_files": [
+        "seaworld-parking-lot.jpg"
+    ],
+    "expected_outputs": {
+        "solution_file": "solution.json",
+        "format": "json",
+        "sample": {
+            "objects": [
+              {
+              "x": 218,
+              "y": 2724,
+              "width": 1254,
+              "height": 459,
+              "label": "truck"
+              },
+              {
+              "x": 1197,
+              "y": 2632,
+              "width": 979,
+              "height": 346,
+              "label": "truck"
+              },
+              {
+              "x": 1472,
+              "y": 3132,
+              "width": 358,
+              "height": 846,
+              "label": "person"
+              },
+              {
+              "x": 0,
+              "y": 2849,
+              "width": 293,
+              "height": 308,
+              "label": "car"
+              }
+            ]
+          }
+    },
+    "evaluation_criteria": {
+        "exact_count": true,
+        "position_tolerance": 10,
+        "size_tolerance": 0.15
+    },
+    "timeout_seconds": 300
+}
